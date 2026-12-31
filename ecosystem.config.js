@@ -3,7 +3,7 @@ module.exports = {
     {
       name: "localmind",
       script: "node_modules/next/dist/bin/next",
-      args: "start -p 3000",
+      args: "start -p 3000 -H 127.0.0.1",
       cwd: process.env.HOME + "/LocalMind",
       env: {
         NODE_ENV: "production",

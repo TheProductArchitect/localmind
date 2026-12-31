@@ -89,7 +89,7 @@ async function ensureServer() {
 
   serverProc = spawn(
     process.platform === "win32" ? "npx.cmd" : "npx",
-    ["next", "start", "-p", String(PORT)],
+    ["next", "start", "-p", String(PORT), "-H", "127.0.0.1"],
     { cwd: ROOT, env: { ...process.env }, stdio: "inherit" }
   );
   serverProc.on("exit", (code) => {
