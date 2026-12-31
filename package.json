@@ -6,9 +6,9 @@
     "node": ">=20.19.0"
   },
   "scripts": {
-    "dev": "next dev -p 3001 -H 0.0.0.0",
+    "dev": "next dev -p 3001 -H 127.0.0.1",
     "build": "next build",
-    "start": "next start -p 3000",
+    "start": "next start -p 3000 -H 127.0.0.1",
     "app": "env -u ELECTRON_RUN_AS_NODE electron electron/main.js",
     "app:dev": "env -u ELECTRON_RUN_AS_NODE LM_APP_URL=http://localhost:3001 electron electron/main.js",
     "lint": "next lint",
