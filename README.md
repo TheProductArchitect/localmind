@@ -9,11 +9,20 @@ machine unless you choose a cloud provider.
 ## Install
 
 ```bash
+git clone https://github.com/TheProductArchitect/localmind.git
+cd localmind
 ./install.sh
 ```
 
-Installs Homebrew, Node.js, Ollama, and PM2 if missing, builds the app, registers it as a
-login process, and opens http://localhost:3000.
+The script:
+
+- installs Homebrew, Node.js, Ollama, PM2, whisper.cpp, ffmpeg and the `pi` coding agent if
+  they are missing, plus a Chromium for the browser tool and a speech model (about 150 MB)
+- copies the app to `~/LocalMind`, builds it, and sets it to start when you log in
+- opens http://localhost:3000, where a short setup helps you download your first model
+
+Your data and the install log (`install.log`) live in `~/.localmind`. If you already have
+Node.js, it needs to be version 20.19 or later; Node 22, 24 and 26 install fastest.
 
 ## Develop
 
